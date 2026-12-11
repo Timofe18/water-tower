@@ -143,8 +143,8 @@ body {
 
 .video-block video {
     width: 100%;
-    max-width: 900px;
     aspect-ratio: 16 / 9;
+    max-height: 80vh;
     background-color: #000;
     border-radius: 28px;
 }
@@ -188,7 +188,7 @@ body {
 /* ===== Страница 1: историческая, белый фон ===== */
 .cont--history {
     background-color: #fff;
-    align-items: flex-start;
+    align-items: stretch;
     gap: 36px;
 }
 
@@ -198,7 +198,6 @@ body {
     align-items: center;
     gap: 28px;
     width: 100%;
-    max-width: 1000px;
     background-color: #d9d9d9;
     padding: 16px;
     border-radius: 30px;
@@ -267,7 +266,6 @@ body {
 /* аудио и таблица на странице 1 */
 .audio-island {
     width: 100%;
-    max-width: 1000px;
     padding: 18px 30px 22px;
     background-color: #d9d9d9;
     border-radius: 30px;
@@ -286,7 +284,6 @@ body {
 
 .history-table {
     width: 100%;
-    max-width: 1000px;
     color: #1f1f1f;
 }
 
@@ -365,7 +362,6 @@ body {
 
 .slides {
     flex: 1;
-    max-width: 900px;
 }
 
 /* показываем только активный блок, содержимое по центру */
@@ -386,9 +382,8 @@ body {
 .cont--slider .slide [class$="__1"] {
     flex: none;
     width: 100%;
-    max-width: 700px;
     height: auto;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 21 / 9;
     margin-left: 0;
 }
 
@@ -458,7 +453,6 @@ body {
 /* ===== Страница 1: «Факт дня» ===== */
 .fact-island {
     width: 100%;
-    max-width: 1000px;
     padding: 18px 30px 22px;
     background-color: #d9d9d9;
     border-radius: 30px;
@@ -500,7 +494,6 @@ body {
 .conclusion,
 .feedback {
     width: 100%;
-    max-width: 900px;
     margin: 0 auto;
     color: #1f1f1f;
 }
@@ -684,7 +677,6 @@ body {
 /* ===== Страница 1: исторический факт (без серой окантовки) ===== */
 .history-fact {
     width: 100%;
-    max-width: 1000px;
     color: #1f1f1f;
 }
 
@@ -751,7 +743,6 @@ body {
 }
 
 .video-text {
-    max-width: 900px;
     line-height: 1.6;
 }
 
