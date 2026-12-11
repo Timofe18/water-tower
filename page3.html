@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Водонапорная Башня — Шуховская башня</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="normalize.css">
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="name">
+                <h1 class="naming">Водонапорная Башня</h1>
+            </div>
+        </div>
+        <nav class="menu">
+            <button class="hamburger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu-list">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="list menu-list" id="menu-list">
+                <a href="index.html">История</a>
+                <a href="page2.html">Интересные факты</a>
+                <a href="page3.html" class="active">Шуховская башня</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="cont cont--video">
+            <div class="video-block">
+                <video controls>
+                    <source src="/video/0001-0360.mp4" type="video/mp4">
+                </video>
+                <h2 class="video-title">Шуховская башня</h2>
+                <p class="video-text">Шуховская башня — это сетчатая гиперболоидная конструкция инженера Владимира Шухова: её собирают из прямых стальных стержней, поэтому она получается лёгкой и прочной. Первую такую башню, водонапорную высотой около 25 метров, Шухов показал в 1896 году в Нижнем Новгороде. Самая известная — радиобашня на Шаболовке в Москве высотой 160 метров, построенная в начале 1920-х годов.</p>
+            </div>
+
+            <section class="conclusion">
+                <h2>Вывод</h2>
+                <p>Водонапорные башни в России прошли путь от кремлёвской подъёмной машины XVII века до сотен башен у железнодорожных станций. С появлением современных водопроводов многие из них потеряли прежнюю роль и со временем разрушились. Но часть башен сохранилась как памятники культуры, и их превращают в жильё, обсерватории и музеи, давая им вторую жизнь.</p>
+            </section>
+
+            <section class="feedback">
+                <h2>Обратная связь</h2>
+                <form id="feedback-form" novalidate>
+                    <label for="fb-name">Ваше имя</label>
+                    <input type="text" id="fb-name" autocomplete="name">
+                    <span class="error" id="err-fb-name"></span>
+
+                    <label for="fb-email">Email</label>
+                    <input type="email" id="fb-email" autocomplete="email">
+                    <span class="error" id="err-fb-email"></span>
+
+                    <label for="fb-message">Сообщение</label>
+                    <textarea id="fb-message" rows="4"></textarea>
+                    <span class="error" id="err-fb-message"></span>
+
+                    <div class="rating-row">
+                        <span class="rating-label">Оцените сайт</span>
+                        <div class="stars" id="rating"></div>
+                        <span class="error" id="err-rating"></span>
+                    </div>
+
+                    <button type="submit" class="btn">Отправить</button>
+                    <p class="form-status" id="form-status" role="status"></p>
+                </form>
+
+                <div class="reviews">
+                    <h3>Ваши отзывы</h3>
+                    <ul id="reviews-list"></ul>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="foot">
+        <h>Контактная Информация:</h>
+        <p>lalalala</p>
+        <h>Номер телефона:</h>
+        <p>lalalala</p>
+        <h>Почта:</h>
+        <p>lalalala</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
