@@ -861,3 +861,21 @@ body {
         padding: 18px 16px 22px;
     }
 }
+
+/* ===== Управление аудио и видео ===== */
+.media-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.video-block .media-controls {
+    justify-content: center;
+    margin-top: 0;
+}
+
+.media-btn {
+    padding: 10px 18px;
+    font-size: 15px;
+}

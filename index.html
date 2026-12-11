@@ -36,10 +36,15 @@
 
             <section class="audio-island">
                 <h2>Журчание ручья</h2>
-                <audio controls>
+                <audio controls id="main-audio">
                     <source src="audio/d096d183d180d187d0b0d0bdd18cd0b5-d180d183d187d18cd18f.mp3" type="audio/mpeg">
                     Ваш браузер не поддерживает воспроизведение аудио.
                 </audio>
+                <div class="media-controls" data-for="main-audio">
+                    <button type="button" class="btn media-btn" data-action="back">−10 с</button>
+                    <button type="button" class="btn media-btn" data-action="toggle">Воспроизвести</button>
+                    <button type="button" class="btn media-btn" data-action="forward">+10 с</button>
+                </div>
             </section>
 
             <article class="history-item">

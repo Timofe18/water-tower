@@ -288,3 +288,39 @@ if (hamburger && menuList) {
         if (window.innerWidth > 768) setMenu(false);
     });
 }
+
+// ===== Управление аудио и видео: пауза и перемотка на 10 секунд =====
+document.querySelectorAll('.media-controls').forEach((box) => {
+    const media = document.getElementById(box.dataset.for);
+    const toggleBtn = box.querySelector('[data-action="toggle"]');
+    if (!media || !toggleBtn) return;
+
+    const updateToggle = () => {
+        toggleBtn.textContent = media.paused ? 'Воспроизвести' : 'Пауза';
+    };
+
+    box.addEventListener('click', (e) => {
+        const btn = e.target.closest('button');
+        if (!btn) return;
+
+        const action = btn.dataset.action;
+        if (action === 'toggle') {
+            if (media.paused) {
+                media.play().catch(() => {});
+            } else {
+                media.pause();
+            }
+        } else if (action === 'back') {
+            media.currentTime = Math.max(0, media.currentTime - 10);
+        } else if (action === 'forward') {
+            const end = Number.isFinite(media.duration) ? media.duration : Infinity;
+            media.currentTime = Math.min(end, media.currentTime + 10);
+        }
+    });
+
+    // кнопка следит и за стандартным плеером
+    media.addEventListener('play', updateToggle);
+    media.addEventListener('pause', updateToggle);
+    media.addEventListener('ended', updateToggle);
+    updateToggle();
+});
